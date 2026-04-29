@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0f172a;
+  --navy-mid: #1e293b;
+  --teal: #0ea5e9;
+  --teal-dim: #0c4a6e;
+  --white: #ffffff;
+  --gray-100: #f1f5f9;
+  --gray-400: #94a3b8;
+  --gray-600: #475569;
+  --green: #22c55e;
+  --amber: #f59e0b;
+  --red: #ef4444;
+}
+
+body {
+  color: #0f172a;
+  background: #f8fafc;
+}
